@@ -65,14 +65,14 @@ const home = {
     <>
       I'm{' '} 
       <span style={{ 
-        color: '#FFFFFF', 
+        color: 'var(--neutral-on-background-strong)', 
         fontWeight: 'bold' 
       }}>
         Raditya
       </span>
       ! by day, a full stack developer and a student of{' '}
       <span style={{ 
-        color: '#FFFFFF', 
+        color: 'var(--neutral-on-background-strong)', 
         fontWeight: 'bold' 
       }}>
         Help University
